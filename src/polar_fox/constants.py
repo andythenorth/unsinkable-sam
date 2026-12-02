@@ -331,7 +331,6 @@ allowed_refits_by_label = {
         "SASH",
         "SOAP",
         "SUGR",
-        ""
     ],
     # used for food tankers to refit to older cargos that don't set liquid bulk and potable bits
     "legacy_allowed_food_grade_liquid_bulk": [
